@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Caminho da pasta com os wallpapers
-WALLPAPER_DIR="/home/josejr/images/wall"
+WALLPAPER_DIR="/home/josejunior/wall"
 
 # Intervalo de tempo (em segundos)
 INTERVALO=50
