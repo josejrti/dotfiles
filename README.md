@@ -14,8 +14,6 @@ My personal Linux configuration files.
 
 ## Screenshots
 
-## Screenshots
-
 ![Desktop](screenshots/1.png)
 ![Desktop](screenshots/2.png)
 ![Desktop](screenshots/3.png)
