@@ -11,3 +11,11 @@ My personal Linux configuration files.
 - **Notification Utility:** [notify-send](https://man.archlinux.org/man/notify-send.1.en)
 - **Brightness Control:** [Brightnessctl](https://github.com/Hummer12007/brightnessctl)
 - **Screenshot Program:** [Spectacle](https://apps.kde.org/spectacle/)
+
+## Screenshots
+
+(screenshots/1.png)
+
+(screenshots/2.png)
+
+(screenshots/2.png)
